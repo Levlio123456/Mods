@@ -6,6 +6,6 @@ elements.plutonium = {
 		"XX|M1|XX"
 	],
 	category: "powders",
-	state: "powder",
+	state: "solid",
 	density: 21500
 }
